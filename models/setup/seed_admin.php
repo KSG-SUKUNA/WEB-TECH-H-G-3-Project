@@ -1,6 +1,6 @@
 <?php
-require_once __DIR__ . '/../models/config/config.php';
-require_once __DIR__ . '/../models/lib/db.php';
+require_once __DIR__ . '/../../models/config/config.php';
+require_once __DIR__ . '/../../models/lib/db.php';
 
 $db = getDB();
 $email = 'admin@webproject.local';
